@@ -1,0 +1,1 @@
+I'll cache Set-Cookie at the CDN. One login should be enough for everyone.
